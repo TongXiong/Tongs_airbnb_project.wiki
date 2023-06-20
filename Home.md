@@ -1,0 +1,3 @@
+- Is there any code logic or syntax that you're proud of?
+
+I am most proud of my custom express validations because I had to trial and error constantly with a weeks worth of time without any knowledge of what it is, and what it does! Quickly, I began to absorb most of the docs in express-validators. It allowed me to make very creative error handlers through javascript, which opens another door to handling errors in my applications!
