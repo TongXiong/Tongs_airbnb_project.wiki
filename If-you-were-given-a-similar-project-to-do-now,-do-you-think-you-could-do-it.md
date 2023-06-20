@@ -1,0 +1,1 @@
+Yes! My first project helped me realize the steps needed in order to create a fully functional backend database! This includes, Routes, middlewares, error-handling, req & res, async & await, and of course how to implement javascript into all of this. 
