@@ -1,0 +1,1 @@
+I am very excited to try and create my own website from scratch! Even though I had a short amount of time to learn and implement sequelize, it built a foundation that will help me tackle the front-end development even more precisely and creatively.
